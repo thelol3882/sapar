@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg">
+  <img src="docs/images/banner-light.svg" width="100%" alt="sapar (сапар, sah-PAR): Kazakh for journey">
+</picture>
+
 # Sapar
 
 *Sapar* (сапар) is Kazakh for a journey. This one takes a person on a short trip through your app, and tells them what is new.
